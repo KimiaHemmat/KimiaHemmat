@@ -1,21 +1,45 @@
-<img align="right" src="assets/dna-engineering.gif" width="320" alt="Mechanical DNA helix animation">
+<img align="right" src="assets/dna-engineering.gif" width="190" alt="Mechanical DNA helix">
 
-<img src="assets/hero.svg" width="520" alt="Hey, I'm Kimia Hemmat. I connect living systems with the world of control and automation. Nonlinear Control, Biotech, ML">
+# Hi, I'm Kimia Hemmat
+
+**Automation & Control Engineering · Machine Learning · Biotechnology**
+
+MSc candidate in Automation Engineering and Control of Complex Systems at the University of Catania, Italy.
+
+I connect living systems with the world of control and automation, exploring nonlinear dynamics, data-driven prediction and engineering applications.
+
+[**Portfolio ↗**](https://kimiahemmat.github.io/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/kimiahemmat/) &nbsp;·&nbsp; [Email](mailto:kimia.hemmat@gmail.com)
 
 <br clear="right">
 
-<img src="assets/divider.svg" width="100%" alt="">
+## Research & engineering
 
-## Tools
+| Control systems | Machine learning | Biotechnology & automation |
+| :--- | :--- | :--- |
+| Nonlinear dynamics, PID control and optimization | Dynamics prediction, model comparison and data analysis | Biomedical signals, device prototyping and industrial automation |
 
-<img src="https://skillicons.dev/icons?i=py,matlab,git,powershell,pycharm&theme=dark" height="46" alt="Python, MATLAB, Git, PowerShell, PyCharm"><img src="assets/3d-design.svg" height="46" alt="3D Design"><img src="assets/siemens.svg" height="46" alt="Siemens TIA Portal">
+## Selected projects
 
-<img src="assets/divider.svg" width="100%" alt="">
+| Project | Focus |
+| :--- | :--- |
+| **[Master's thesis](https://github.com/KimiaHemmat/master-thesis-pendulum-ml-pid)** | Nonlinear pendulum control and machine-learning state prediction benchmarks |
+| **[Smart nonlinear controller](https://github.com/KimiaHemmat/smart-non-linear-controller)** | Nonlinear simulation, PID baseline and Bayesian optimization of controller gains |
+| **[AI for nonlinear control](https://github.com/KimiaHemmat/ai-control-nonlinear-systems)** | Curated research and resources on AI methods for nonlinear control systems |
+| **[Genetic path optimizer](https://github.com/KimiaHemmat/Genetic-Path-Optimizer)** | Path optimization using genetic algorithms |
 
-## My Contact
+For additional academic projects, experiments and visual demonstrations, explore my [**research portfolio**](https://kimiahemmat.github.io/).
 
-<a href="https://www.linkedin.com/in/kimiahemmat/"><img src="assets/linkedin.svg" height="44" alt="LinkedIn"></a>&nbsp;<a href="https://kimiahemmat.github.io/"><img src="assets/globe.svg" height="44" alt="Portfolio"></a>&nbsp;<a href="mailto:kimia.hemmat@gmail.com"><img src="assets/mail.svg" height="44" alt="Email"></a>
+## Technical toolkit
+
+<img src="https://skillicons.dev/icons?i=py,matlab,git,powershell,pycharm&theme=dark" height="38" alt="Python, MATLAB, Git, PowerShell, PyCharm"> <img src="assets/3d-design.svg" height="38" alt="3D design"> <img src="assets/siemens.svg" height="38" alt="Siemens TIA Portal">
+
+| Area | Tools & methods |
+| :--- | :--- |
+| Scientific computing | Python · MATLAB · NumPy · scikit-learn |
+| Control & optimization | PID · Nonlinear simulation · Bayesian optimization · Genetic algorithms |
+| Engineering & automation | Siemens TIA Portal · PLC · HMI · 3D design |
+| Development | Git · PowerShell · PyCharm |
 
 <div align="center">
-<img src="assets/gradient-line.svg" width="640" alt="Adapt. Learn. Build what comes next.">
+<img src="assets/gradient-line.svg" width="520" alt="Adapt. Learn. Build what comes next.">
 </div>
