@@ -2,7 +2,9 @@
 
 <img src="assets/name-gradient.svg" width="480" alt="Hi, I'm Kimia Hemmat — γ">
 
-**Automation & Control Engineering · Machine Learning · Biotechnology**
+<div align="center">
+  <img src="assets/focus-areas.svg" width="720" alt="Areas of Focus: Automation, Control Engineering, Machine Learning and Biotechnology">
+</div>
 
 I connect living systems with the world of control and automation, exploring nonlinear dynamics, data-driven prediction and engineering applications.
 
