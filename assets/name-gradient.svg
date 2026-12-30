@@ -1,11 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="190" viewBox="0 0 520 190">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
-<stop offset="0" stop-color="#2dffe6"><animate attributeName="stop-color" values="#2dffe6;#00c8dc;#2dffe6" dur="6s" repeatCount="indefinite"/></stop>
-<stop offset="0.55" stop-color="#00c8dc"><animate attributeName="stop-color" values="#00c8dc;#008cc8;#00c8dc" dur="6s" repeatCount="indefinite"/></stop>
-<stop offset="1" stop-color="#008cc8"><animate attributeName="stop-color" values="#008cc8;#2dffe6;#008cc8" dur="6s" repeatCount="indefinite"/></stop>
-</linearGradient></defs>
-<text x="0" y="34" font-family="Georgia,serif" font-size="28" fill="#a5c3d2">Hey, I'm</text>
-<text x="0" y="108" font-family="Georgia,serif" font-size="72" font-weight="bold" fill="url(#g)">Kimia</text>
-<text x="0" y="182" font-family="Georgia,serif" font-size="72" font-weight="bold" fill="url(#g)">Hemmat</text>
-<text x="252" y="70" font-family="Georgia,serif" font-size="17" fill="#5aa0af">γ</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="150" viewBox="0 0 520 150"><defs><linearGradient id="g" x1="0%" x2="100%"><stop stop-color="#35e6d2"/><stop offset=".45" stop-color="#32c9e8"/><stop offset=".78" stop-color="#70aaff"/><stop offset="1" stop-color="#ae91f5"/></linearGradient></defs><text x="4" y="32" font-family="Georgia,serif" font-size="25" fill="#8b949e">Hi, I'm</text><text x="2" y="108" font-family="Georgia,serif" font-size="58" font-weight="bold" fill="url(#g)">Kimia Hemmat</text><text x="460" y="68" font-family="Georgia,serif" font-size="18" fill="#70aaff">γ</text></svg>
