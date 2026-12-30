@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="430" viewBox="0 0 560 430">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#2dffe6"><animate attributeName="stop-color" values="#2dffe6;#00c8dc;#2dffe6" dur="6s" repeatCount="indefinite"/></stop>
+<stop offset="0.55" stop-color="#00c8dc"><animate attributeName="stop-color" values="#00c8dc;#0082dc;#00c8dc" dur="6s" repeatCount="indefinite"/></stop>
+<stop offset="1" stop-color="#0082dc"><animate attributeName="stop-color" values="#0082dc;#2dffe6;#0082dc" dur="6s" repeatCount="indefinite"/></stop>
+</linearGradient></defs>
+<text x="0" y="36" font-family="Georgia,serif" font-size="30" fill="#a5c3d2">Hey, I'm</text>
+<text x="0" y="104" font-family="Georgia,serif" font-size="62" font-weight="bold" fill="url(#g)">Kimia Hemmat</text>
+<text x="478" y="66" font-family="Georgia,serif" font-size="15" fill="#5aa0af">γ</text>
+<text x="0" y="168" font-family="Georgia,serif" font-size="34" fill="#f0f6fc">I connect living systems</text>
+<text x="0" y="216" font-family="Georgia,serif" font-size="34" fill="#f0f6fc">with the world of control</text>
+<text x="0" y="264" font-family="Georgia,serif" font-size="34" fill="#f0f6fc">and automation.</text>
+<g font-family="Georgia,serif" font-size="20" fill="#f0f6fc">
+<rect x="0" y="300" width="196" height="48" rx="24" fill="#0a1e2c" stroke="#00becd" stroke-width="2"/>
+<text x="20" y="331">Nonlinear Control</text>
+<rect x="210" y="300" width="112" height="48" rx="24" fill="#0a1e2c" stroke="#00becd" stroke-width="2"/>
+<text x="232" y="331">Biotech</text>
+<rect x="336" y="300" width="66" height="48" rx="24" fill="#0a1e2c" stroke="#00becd" stroke-width="2"/>
+<text x="356" y="331">ML</text>
+</g>
+</svg>
