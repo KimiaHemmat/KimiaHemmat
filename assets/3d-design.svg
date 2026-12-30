@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="58" viewBox="0 0 250 58">
+<rect width="250" height="58" rx="12" fill="#102a3c" stroke="#00becd" stroke-width="2"/>
+<polygon points="34,13 49,21 34,29 19,21" fill="#2df0e1"/>
+<polygon points="19,21 34,29 34,45 19,37" fill="#0096be"/>
+<polygon points="49,21 34,29 34,45 49,37" fill="#006eaa"/>
+<text x="62" y="40" font-family="Arial,sans-serif" font-size="28" font-weight="bold" fill="#f0f6fc">3D Design</text>
+</svg>
