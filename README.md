@@ -8,10 +8,7 @@
 
 ## Tools
 
-<img src="https://skillicons.dev/icons?i=py,matlab,git,powershell,pycharm&theme=dark" height="46" alt="Python, MATLAB, Git, PowerShell, PyCharm">
-<img src="assets/autodesk.svg" height="46" alt="Autodesk">
-<img src="assets/comsol.svg" height="46" alt="COMSOL">
-<img src="assets/siemens.svg" height="46" alt="Siemens TIA Portal">
+<img src="https://skillicons.dev/icons?i=py,matlab,git,powershell,pycharm&theme=dark" height="46" alt="Python, MATLAB, Git, PowerShell, PyCharm"><img src="assets/autodesk.svg" height="46" alt="Autodesk"><img src="assets/comsol.svg" height="46" alt="COMSOL"><img src="assets/siemens.svg" height="46" alt="Siemens TIA Portal">
 
 <img src="assets/divider.svg" width="100%" alt="">
 
