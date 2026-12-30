@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="196" viewBox="0 0 720 196" role="img" aria-labelledby="title desc">
+  <title id="title">Areas of Focus</title>
+  <desc id="desc">Automation, Control Engineering, Machine Learning, and Biotechnology.</desc>
+  <defs>
+    <linearGradient id="heading" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#69D6C5"/>
+      <stop offset=".52" stop-color="#83B9F5"/>
+      <stop offset="1" stop-color="#B9A1F5"/>
+    </linearGradient>
+    <linearGradient id="automation" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#69D6C5" stop-opacity=".20"/>
+      <stop offset="1" stop-color="#69D6C5" stop-opacity=".035"/>
+    </linearGradient>
+    <linearGradient id="control" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#83B9F5" stop-opacity=".20"/>
+      <stop offset="1" stop-color="#83B9F5" stop-opacity=".035"/>
+    </linearGradient>
+    <linearGradient id="ml" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#B9A1F5" stop-opacity=".20"/>
+      <stop offset="1" stop-color="#B9A1F5" stop-opacity=".035"/>
+    </linearGradient>
+    <linearGradient id="bio" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E5A9D0" stop-opacity=".20"/>
+      <stop offset="1" stop-color="#E5A9D0" stop-opacity=".035"/>
+    </linearGradient>
+  </defs>
+
+  <text x="2" y="16" fill="url(#heading)" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="2.6">AREAS OF FOCUS</text>
+  <path d="M2 27 H718" stroke="currentColor" opacity=".14"/>
+
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="1" y="38" width="350" height="68" rx="12" fill="url(#automation)" stroke="#69D6C5" stroke-opacity=".42"/>
+    <g transform="translate(22 57)" fill="none" stroke="#69D6C5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="1" y="1" width="15" height="12" rx="2"/>
+      <path d="M5 17h7M8.5 13v4M20 5h5v12h-5M18 11h2"/>
+      <circle cx="8.5" cy="7" r="2"/>
+    </g>
+    <text x="62" y="67" fill="#69D6C5" font-size="15" font-weight="650">Automation</text>
+    <text x="62" y="86" fill="currentColor" opacity=".72" font-size="11.5">Systems &amp; integration</text>
+
+    <rect x="369" y="38" width="350" height="68" rx="12" fill="url(#control)" stroke="#83B9F5" stroke-opacity=".42"/>
+    <g transform="translate(391 56)" fill="none" stroke="#83B9F5" stroke-width="1.8" stroke-linecap="round">
+      <path d="M2 4h24M2 12h24M2 20h24"/>
+      <circle cx="9" cy="4" r="3" fill="#192B42"/>
+      <circle cx="19" cy="12" r="3" fill="#192B42"/>
+      <circle cx="12" cy="20" r="3" fill="#192B42"/>
+    </g>
+    <text x="431" y="67" fill="#83B9F5" font-size="15" font-weight="650">Control Engineering</text>
+    <text x="431" y="86" fill="currentColor" opacity=".72" font-size="11.5">Dynamics &amp; control</text>
+
+    <rect x="1" y="119" width="350" height="68" rx="12" fill="url(#ml)" stroke="#B9A1F5" stroke-opacity=".42"/>
+    <g transform="translate(22 138)" fill="none" stroke="#B9A1F5" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M13 1a7 7 0 0 0-7 7v2a5 5 0 0 0 0 10h2M13 1a7 7 0 0 1 7 7v2a5 5 0 0 1 0 10h-2M13 1v25M6 9h4M16 9h4M6 17h4M16 17h4"/>
+      <circle cx="13" cy="13" r="2"/>
+    </g>
+    <text x="62" y="148" fill="#B9A1F5" font-size="15" font-weight="650">Machine Learning</text>
+    <text x="62" y="167" fill="currentColor" opacity=".72" font-size="11.5">Data-driven methods</text>
+
+    <rect x="369" y="119" width="350" height="68" rx="12" fill="url(#bio)" stroke="#E5A9D0" stroke-opacity=".42"/>
+    <g transform="translate(393 135)" fill="none" stroke="#E5A9D0" stroke-width="1.7" stroke-linecap="round">
+      <path d="M3 2c18 0 18 24 0 24M23 2C5 2 5 26 23 26M5 6h16M4 13h18M5 20h16"/>
+    </g>
+    <text x="431" y="148" fill="#E5A9D0" font-size="15" font-weight="650">Biotechnology</text>
+    <text x="431" y="167" fill="currentColor" opacity=".72" font-size="11.5">Biological systems</text>
+  </g>
+</svg>
