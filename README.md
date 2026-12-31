@@ -1,6 +1,6 @@
 <img align="right" src="assets/dna-engineering.gif" width="190" alt="Mechanical DNA helix">
 
-<img src="assets/name-gradient.svg" width="480" alt="Hi, I'm Kimia Hemmat — γ">
+<img src="assets/name-gradient.svg" width="480" alt="Hey, I'm Kimia Hemmat — γ">
 
 <div align="center">
   <img src="assets/focus-areas.svg" width="720" alt="Areas of Focus: Automation, Control Engineering, Machine Learning and Biotechnology">
