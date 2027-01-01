@@ -2,8 +2,6 @@
 
 <img src="assets/hero.svg" width="520" alt="Hey, I'm Kimia Hemmat. I connect living systems with the world of control and automation. Nonlinear Control, Biotech, ML">
 
-Kimia Hemmat — Automation & Control Engineering, Machine Learning, Biotechnology
-
 <br clear="right">
 
 <img src="assets/divider.svg" width="100%" alt="">
