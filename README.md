@@ -1,21 +1,35 @@
-<img align="right" src="assets/dna-engineering.gif" width="320" alt="Mechanical DNA helix animation">
+<img align="right" src="assets/dna-engineering.gif" width="190" alt="Mechanical DNA helix">
 
-<img src="assets/hero.svg" width="520" alt="Hey, I'm Kimia Hemmat. I connect living systems with the world of control and automation. Nonlinear Control, Biotech, ML">
+<img src="assets/name-gradient.svg" width="480" alt="Hey, I'm Kimia Hemmat — γ">
+
+<div align="center">
+  <img src="assets/focus-areas.svg" width="720" alt="Areas of Focus: Automation, Control Engineering, Machine Learning and Biotechnology">
+</div>
+
+I connect living systems with the world of control and automation, exploring nonlinear dynamics, data-driven prediction and engineering applications.
 
 <br clear="right">
 
-<img src="assets/divider.svg" width="100%" alt="">
+For additional academic projects, experiments and visual demonstrations, explore my [**Portfolio ↗**](https://kimiahemmat.github.io/).
 
-## Tools
+## Technical toolkit
 
-<img src="https://skillicons.dev/icons?i=py,matlab,git,powershell,pycharm&theme=dark" height="46" alt="Python, MATLAB, Git, PowerShell, PyCharm"><img src="assets/3d-design.svg" height="46" alt="3D Design"><img src="assets/siemens.svg" height="46" alt="Siemens TIA Portal">
-
-<img src="assets/divider.svg" width="100%" alt="">
-
-## My Contact
-
-<a href="https://www.linkedin.com/in/kimiahemmat/"><img src="assets/linkedin.svg" height="44" alt="LinkedIn"></a>&nbsp;<a href="https://kimiahemmat.github.io/"><img src="assets/globe.svg" height="44" alt="Portfolio"></a>&nbsp;<a href="mailto:kimia.hemmat@gmail.com"><img src="assets/mail.svg" height="44" alt="Email"></a>
+| | Tools & methods |
+| :--- | :--- |
+| **Scientific computing** | Python · MATLAB · NumPy · scikit-learn |
+| **Control & optimization** | PID control · Nonlinear simulation · Bayesian optimization · Genetic algorithms |
+| **Engineering & automation** | Siemens TIA Portal · PLC · HMI · 3D design |
+| **Development** | Git · PowerShell · PyCharm |
 
 <div align="center">
-<img src="assets/gradient-line.svg" width="640" alt="Adapt. Learn. Build what comes next.">
+<img src="assets/gradient-line.svg" width="520" alt="Adapt. Learn. Build what comes next.">
+</div>
+
+---
+
+<div align="center">
+<a href="mailto:kimia.hemmat@gmail.com"><img src="assets/mail.svg" width="24" alt="Email"></a> &nbsp;
+<a href="mailto:kimia.hemmat@gmail.com">Email</a> &nbsp;&nbsp;·&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/kimiahemmat/"><img src="assets/linkedin.svg" width="24" alt="LinkedIn"></a> &nbsp;
+<a href="https://www.linkedin.com/in/kimiahemmat/">LinkedIn</a>
 </div>
