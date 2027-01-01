@@ -8,7 +8,7 @@
 
 I connect living systems with the world of control and automation, exploring nonlinear dynamics, data-driven prediction and engineering applications.
 
-<sub>Kimia Hemmat — Automation & Control Engineering, Machine Learning, Biotechnology</sub>
+<sub><font color="#7d8b99">Kimia Hemmat — Automation & Control Engineering, Machine Learning, Biotechnology</font></sub>
 
 <br clear="right">
 
